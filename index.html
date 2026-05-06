@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FitPro Workout</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #0f0f0f;
+      color: white;
+    }
+
+    header {
+      background: black;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav button {
+      margin: 5px;
+      padding: 10px;
+      background: #00ffcc;
+      border: none;
+      cursor: pointer;
+    }
+
+    section {
+      display: none;
+      padding: 20px;
+    }
+
+    .active {
+      display: block;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 10px;
+    }
+
+    h3 {
+      color: #00ffcc;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>🔥 FitPro Workout System</h1>
+  <nav>
+    <button onclick="show('home')">Home</button>
+    <button onclick="show('workout')">Workout</button>
+    <button onclick="show('advanced')">Advanced</button>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="active">
+  <h2>Welcome to FitPro 💪</h2>
+  <p>Follow proper sets & reps and build your body</p>
+</section>
+
+<!-- WORKOUT -->
+<section id="workout">
+  <h2>🏋️ Beginner / Intermediate Workout</h2>
+
+  <div class="card">
+    <h3>Chest (3-4 sets)</h3>
+    Bench Press → 8-12 reps<br>
+    Incline Dumbbell Press → 10 reps<br>
+    Push-ups → 15 reps
+  </div>
+
+  <div class="card">
+    <h3>Back (3-4 sets)</h3>
+    Pull-ups → 8 reps<br>
+    Lat Pulldown → 10 reps<br>
+    Deadlift → 6-8 reps
+  </div>
+
+  <div class="card">
+    <h3>Legs (4 sets)</h3>
+    Squat → 8-10 reps<br>
+    Leg Press → 10 reps<br>
+    Lunges → 12 reps
+  </div>
+
+  <div class="card">
+    <h3>Shoulders (3 sets)</h3>
+    Overhead Press → 8 reps<br>
+    Lateral Raise → 12 reps
+  </div>
+
+  <div class="card">
+    <h3>Arms (3 sets)</h3>
+    Biceps Curl → 10 reps<br>
+    Triceps Dips → 12 reps
+  </div>
+
+  <div class="card">
+    <h3>Abs</h3>
+    Crunches → 15 reps<br>
+    Plank → 30 sec
+  </div>
+</section>
+
+<!-- ADVANCED -->
+<section id="advanced">
+  <h2>🔥 Hardcore Advanced Workout</h2>
+
+  <div class="card">
+    <h3>Full Body Power</h3>
+    Deadlift → 5 reps (heavy)<br>
+    Squat → 5 reps<br>
+    Bench Press → 5 reps
+  </div>
+
+  <div class="card">
+    <h3>Hardcore Moves</h3>
+    Muscle-up → 5 reps<br>
+    Pistol Squat → 6 reps<br>
+    Handstand Push-up → 5 reps<br>
+    Dragon Flag → 5 reps
+  </div>
+</section>
+
+<script>
+function show(id){
+  document.querySelectorAll("section").forEach(s=>s.classList.remove("active"));
+  document.getElementById(id).classList.add("active");
+}
+</script>
+
+</body>
+</html>
